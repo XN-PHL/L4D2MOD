@@ -1,0 +1,107 @@
+[h1]⚡ XNP 四技能冲刺｜完整版 v0.8.28 ⚡[/h1]
+[b]把《求生之路2》的近战，从“走过去砍”直接变成“高速切入战场”。[/b]
+
+[b]四套冲刺｜空中三连斩｜范围击飞｜Tank / Witch 连击｜石块处理｜18格 DASH HUD[/b]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[h2]🔥 这次是完整玩法版[/h2]
+经过多轮实机调整，地面冲刺、空中短冲、攻击冲刺、右键控制冲刺已经组成完整的四技能高速近战系统。
+
+它不是单纯的“跑得更快”，也不是无敌脚本。
+核心就是：[b]用近战直接完成位移、切入、连击、击退、脱离和空中追击。[/b]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[h2]⚔ 四个核心冲刺[/h2]
+[list]
+[*][b]① 地面瞬冲[/b] — 快速脱地并水平冲出，WASD 可基于启动方向修正路线
+[*][b]② 空中短冲[/b] — 空中快速位移，用来调整位置和衔接下一步动作
+[*][b]③ 攻击冲刺[/b] — 高速切入敌群，支持空中三连斩、命中反馈与连击强化
+[*][b]④ 右键控制冲刺[/b] — 三维方向高速突进，拥有更强的击退与控制能力
+[/list]
+
+[h2]💥 不只是冲刺[/h2]
+[list]
+[*]近战攻击速度强化
+[*]普通感染者击飞、布娃娃和爆炸式命中反馈
+[*]特殊感染者、Charger、Witch、Tank 拥有独立交互和控制逻辑
+[*]Tank / Witch 连击与强化伤害阶段
+[*]Tank 石块可被近战处理，并带有弹反 / 碎片反馈
+[*]命中特殊目标可恢复 DASH 资源
+[*]技能窗口包含坠落与落地保护
+[*]HUD 实时显示 DASH 资源和下一格恢复时间
+[/list]
+
+[h2]🔋 18格 DASH 资源[/h2]
+[b]最大 18 格 DASH。[/b]
+
+不同冲刺消耗不同资源。
+命中特殊感染者、Tank 或 Witch 可以恢复 DASH。
+资源、生命消耗和技能强度是玩法的一部分，不是 Bug。
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[h2]🎮 操作逻辑[/h2]
+[b]使用你当前绑定的 Walk 键（通常是 Left Shift）配合鼠标左右键。[/b]
+
+[list]
+[*][b]地面状态[/b]：触发地面冲刺
+[*][b]空中状态[/b]：可进入空中短冲
+[*][b]Walk + 鼠标左键[/b]：攻击冲刺 / 空中三连斩路线
+[*][b]Walk + 鼠标右键[/b]：右键控制冲刺路线
+[/list]
+
+[b]最终按键判定以 v0.8.28 当前源码为准；发布包会再次自动核对操作说明，不改玩法逻辑。[/b]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[h2]🧩 技术特点[/h2]
+[list]
+[*][b]Pure VScript / 纯 VScript[/b]
+[*]不需要 SourceMod
+[*]不需要 VSLib
+[*]不需要额外控制台命令
+[*]订阅后按正常 L4D2 模组方式启用
+[/list]
+
+[h2]⚠ 兼容与说明[/h2]
+[list]
+[*]这是高机动玩法模组，会明显改变原版近战和移动节奏
+[*]Tank 的实际物理位移仍可能受到 Source 引擎碰撞、地图结构和角度限制
+[*]如果另一个模组覆盖相同 VScript 入口，可能发生冲突
+[*]建议同一时间只启用一个修改同类近战玩法入口的 XNP 模组
+[/list]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[h2]🔗 源码 / 演示 / 相关链接[/h2]
+
+[b]GitHub 源码：[/b]
+[url=https://github.com/XN-PHL/L4D2MOD]https://github.com/XN-PHL/L4D2MOD[/url]
+
+[b]原创意工坊页面：[/b]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3751981994]https://steamcommunity.com/sharedfiles/filedetails/?id=3751981994[/url]
+
+[b]YouTube 演示：[/b]
+[url=https://youtu.be/iyNGiSlu6qs]https://youtu.be/iyNGiSlu6qs[/url]
+
+[b]Bilibili：[/b]
+[url=https://b23.tv/gj4qmQi]https://b23.tv/gj4qmQi[/url]
+
+[h2]其他 XNP 相关工坊链接[/h2]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3746049088]https://steamcommunity.com/sharedfiles/filedetails/?id=3746049088[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3743630304]https://steamcommunity.com/sharedfiles/filedetails/?id=3743630304[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3743012863]https://steamcommunity.com/sharedfiles/filedetails/?id=3743012863[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3742182171]https://steamcommunity.com/sharedfiles/filedetails/?id=3742182171[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3498056554]https://steamcommunity.com/sharedfiles/filedetails/?id=3498056554[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3543272119]https://steamcommunity.com/sharedfiles/filedetails/?id=3543272119[/url]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[h2]📜 源码许可[/h2]
+源码继续采用 MIT License。
+
+允许查看、学习、修改、整合和二次发布；再分发源码或修改版时，请保留原版权声明和 MIT License，并保留原作者 XNPHL / XN-PHL 与原工坊页面链接。
+
+[b]Left 4 Dead 2、Source、Valve 及相关游戏资产归 Valve 或其对应权利方所有。[/b]
