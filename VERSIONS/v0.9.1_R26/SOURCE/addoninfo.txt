@@ -1,0 +1,10 @@
+"AddonInfo"
+{
+    "addonSteamAppID"        "550"
+    "addontitle"             "XNP Ghostrunner 0.9.1 Test7C11B R26"
+    "addonversion"           "0.9.1"
+    "addontagline"           "Reliable Right heavy-target player recoil"
+    "addonauthor"            "XNPHL"
+    "addonDescription"       "R26 preserves C11A and restores reliable player recoil for Right Dash contacts with Tank and Charger."
+    "addonContent_Script"    "1"
+}

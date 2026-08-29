@@ -1,0 +1,1 @@
+printl("[XNP ATS ENTRY] 0.9.1-test7C11B-r26-right-heavy-player-recoil-restore director -> xnp_ghostrunner_execution_branch"); IncludeScript("xnp_ghostrunner_execution_branch"); printl("[XNP ATS ENTRY] 0.9.1-test7C11B-r26-right-heavy-player-recoil-restore IncludeScript returned");

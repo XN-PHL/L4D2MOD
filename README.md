@@ -1,23 +1,82 @@
-# XNP Four-Skill Dash v0.8.28 / XNP 四技能冲刺 v0.8.28
+# XNP Four-Skill Melee System v0.9.1 / XNP 四技能近战系统 v0.9.1
 
-Pure VScript gameplay mod for Left 4 Dead 2. The v0.8.28 release combines four melee-driven dash routes, airborne triple slash, target-specific control, rock/parry handling, an 18-charge resource system, and the finalized Ground movement chain.
+High-speed VScript melee mobility mod for Left 4 Dead 2.
 
-## Links
+## Current public line
 
-- Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3751981994
-- Current source repository: https://github.com/XN-PHL/L4D2MOD
+- Public version: `0.9.1`
+- Current engineering successor: `0.9.1_C11B_R26`
+- Automated gates: PASS
+- User runtime gate: PARTIAL — two visual Right Dash rebound checks remain pending (Tank / Charger)
+- Multiplayer: NOT TESTED
+
+## Main gameplay
+
+- 8-way Ground Dash
+- Airborne Attack Dash / triple slash, up to three consecutive uses
+- Right Dash knockback/control
+- Dedicated Tank / Charger heavy-target interactions
+- Air Hold / Air-short
+- 24-point DASH resource system
+- Fall protection
+- Emergency escape
+- Faster melee attack speed (~1.8x vanilla)
+- Quickdraw
+- Consecutive-hit damage scaling
+- Common Blast
+- Tank Rock Parry
+- Smoker escape
+- Dedicated Boomer / Witch / Tank behavior
+- Hidden 10-second self-terminate for unrecoverable map-out/stuck states
+
+## Controls
+
+The Skill Key is the in-game **Walk / Stealth** key, default **Left Shift**.
+
+- Ground: Skill Key + movement direction
+- Airborne: keep holding Skill Key + Left Click → Attack Dash
+- Airborne: keep holding Skill Key + Right Click → Right Dash
+- Airborne: hold Skill Key → Air Hold
+- Release during Air Hold → Air-short
 
 ## Installation
 
-Place the packaged VPK in `left4dead2/addons` and enable only one XNP build that owns the same VScript entry. The Workshop release is installed through Steam normally.
+Place the packaged VPK in:
 
-## Technical scope
+`Left 4 Dead 2/left4dead2/addons`
 
-- Pure VScript
-- No SourceMod
-- No VSLib
-- Runtime source is stored in `SOURCE/`
+Enable only one XNP build that owns the same VScript entry.
+
+No SourceMod or VSLib is required.
+
+## Versioned source policy
+
+Historical source is preserved. Do not overwrite old stable source snapshots.
+
+- Legacy root `SOURCE/`: historical v0.8.28 source
+- Current v0.9.1 source: `VERSIONS/v0.9.1_R26/SOURCE/`
+
+## Validation status
+
+R26 passed:
+- static audit;
+- official VPK build/reverse identity checks;
+- install identity check;
+- ordinary `c1m1_hotel` load smoke.
+
+Pending user-visible tests:
+1. airborne Right Dash into Tank → player visibly rebounds;
+2. airborne Right Dash into Charger → player visibly rebounds.
+
+Until those two checks pass, R26 must not be described as fully runtime-verified.
+
+## Links
+
+- Steam Workshop current project: https://steamcommunity.com/sharedfiles/filedetails/?id=3780918320
+- Repository: https://github.com/XN-PHL/L4D2MOD
+
+A Nexus Mods link may be added after the Nexus page is successfully published and verified.
 
 ## License
 
-MIT. Left 4 Dead 2, Source, Valve, and related game assets belong to Valve or their respective rights holders.
+MIT for user-authored source. Left 4 Dead 2, Source, Valve and related game assets belong to Valve or their respective rights holders.

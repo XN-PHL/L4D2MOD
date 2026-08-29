@@ -1,0 +1,14 @@
+{
+  "schema": "XNP_GR_R26_SOURCE_IDENTITY_V1",
+  "created_at": "2026-08-29T01:28:11.8775134+08:00",
+  "source_role": "C11B_R26_RIGHT_HEAVY_PLAYER_RECOIL_RESTORE",
+  "source_name": "XNP_GR_0.9.1_TEST7C11B_R26_RIGHT_HEAVY_PLAYER_RECOIL_RESTORE_SOURCE",
+  "public_version": "0.9.1",
+  "version": "0.9.1-test7C11B-r26-right-heavy-player-recoil-restore",
+  "build_marker": "GR_091_TEST7C11B_R26_RIGHT_HEAVY_PLAYER_RECOIL_RESTORE_A",
+  "parent_version": "0.9.1-test7C11A-r25r1-charger-clash-self-terminate",
+  "parent_core_sha256": "2B399B96E37D26583711B6BF619BC53D05466528D1A843859EB6C2B5E6C762ED",
+  "parent_vpk_sha256": "9FDB15FBD853EBB58BD1DEB7EC06C75F7A3E4532BA760FB15436629618A993F7",
+  "authorized_fix_count": 2,
+  "planned_vpk_name": "xnp_gr_0.9.1_test7c11b_r26_right_heavy_player_recoil_restore.vpk"
+}
