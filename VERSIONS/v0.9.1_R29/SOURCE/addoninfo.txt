@@ -1,0 +1,10 @@
+"AddonInfo"
+{
+    "addonSteamAppID"        "550"
+    "addontitle"             "XNP Ghostrunner 0.9.1 Test7C11D R29"
+    "addonversion"           "0.9.1"
+    "addontagline"           "Reliable Right heavy-target player recoil"
+    "addonauthor"            "XNPHL"
+    "addonDescription"       "R29 preserves R26 and restricts Right heavy settlement to 24-unit immediate contact or one deterministic 224-unit terminal forward-hemisphere scan."
+    "addonContent_Script"    "1"
+}

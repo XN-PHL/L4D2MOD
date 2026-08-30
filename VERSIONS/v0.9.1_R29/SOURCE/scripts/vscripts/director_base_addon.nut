@@ -1,0 +1,1 @@
+printl("[XNP ATS ENTRY] 0.9.1-test7C11D-r29-terminal-heavy-hemisphere-scan director -> xnp_ghostrunner_execution_branch"); IncludeScript("xnp_ghostrunner_execution_branch"); printl("[XNP ATS ENTRY] 0.9.1-test7C11D-r29-terminal-heavy-hemisphere-scan IncludeScript returned");

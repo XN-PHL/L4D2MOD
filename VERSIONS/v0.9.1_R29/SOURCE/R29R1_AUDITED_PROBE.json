@@ -1,0 +1,347 @@
+{
+  "schema": "XNP_GR_R29R1_AUDITED_PROBE_V1",
+  "result": "PASS",
+  "execution_class": "STATIC_DECISION_AND_CALL_GRAPH_AUDIT_RUNTIME_USER_TEST_PENDING",
+  "radius_source": "FALLBACK_USER_DESIGN_224",
+  "exact_source_sha256": "19C0122D31B6C54638C826016D4E7DF687071A9D113E227A528E23DE235078F3",
+  "decision_functions": [
+    "ConfirmRightHeavyImmediateContact",
+    "FindRightHeavyTerminalPrimary",
+    "ProcessRightHeavyTerminalScan",
+    "FinishGRDashStrikeWithRightTerminalScan",
+    "ProcessRightDashPushHit",
+    "CommitRightHeavyPlayerRecoil"
+  ],
+  "probes": [
+    {
+      "id": "I01",
+      "expected": {
+        "candidate": true,
+        "immediate": false,
+        "sideEffects": 0
+      },
+      "actual": {
+        "candidate": true,
+        "immediate": false,
+        "sideEffects": 0
+      },
+      "pass": true,
+      "evidence": "Tank candidate width 210; immediate margin 24"
+    },
+    {
+      "id": "I02",
+      "expected": {
+        "immediate": true
+      },
+      "actual": {
+        "immediate": true
+      },
+      "pass": true,
+      "evidence": "Tank hull gap 21.1574"
+    },
+    {
+      "id": "I03",
+      "expected": {
+        "candidate": true,
+        "immediate": false
+      },
+      "actual": {
+        "candidate": true,
+        "immediate": false
+      },
+      "pass": true,
+      "evidence": "Charger candidate-only sample"
+    },
+    {
+      "id": "I04",
+      "expected": {
+        "immediate": true,
+        "transactions": 1
+      },
+      "actual": {
+        "immediate": true,
+        "transactions": 1
+      },
+      "pass": true,
+      "evidence": "Current-tick swept crossing"
+    },
+    {
+      "id": "H01",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "dot=1"
+    },
+    {
+      "id": "H02",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "dot=0.7071067811865476"
+    },
+    {
+      "id": "H03",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "dot=0.7071067811865476"
+    },
+    {
+      "id": "H04",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "dot=0.017452406437283376"
+    },
+    {
+      "id": "H05",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "dot=0.017452406437283376"
+    },
+    {
+      "id": "H06",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "dot=6.123233995736766e-17"
+    },
+    {
+      "id": "H07",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "dot=6.123233995736766e-17"
+    },
+    {
+      "id": "H08",
+      "expected": {
+        "pass": false
+      },
+      "actual": {
+        "pass": false
+      },
+      "pass": true,
+      "evidence": "dot=-0.017452406437283477"
+    },
+    {
+      "id": "H09",
+      "expected": {
+        "pass": false
+      },
+      "actual": {
+        "pass": false
+      },
+      "pass": true,
+      "evidence": "dot=-0.017452406437283477"
+    },
+    {
+      "id": "H10",
+      "expected": {
+        "pass": false
+      },
+      "actual": {
+        "pass": false
+      },
+      "pass": true,
+      "evidence": "dot=-1"
+    },
+    {
+      "id": "D01",
+      "expected": {
+        "targetDot": 1,
+        "playerDot": 1
+      },
+      "actual": {
+        "targetDot": 1,
+        "playerDot": 1
+      },
+      "pass": true,
+      "evidence": "offset=80; both directions derive from locked dashDir, not target offset"
+    },
+    {
+      "id": "D02",
+      "expected": {
+        "targetDot": 1,
+        "playerDot": 1
+      },
+      "actual": {
+        "targetDot": 1,
+        "playerDot": 1
+      },
+      "pass": true,
+      "evidence": "offset=-80; both directions derive from locked dashDir, not target offset"
+    },
+    {
+      "id": "D03",
+      "expected": {
+        "targetDot": 1,
+        "playerDot": 1
+      },
+      "actual": {
+        "targetDot": 1,
+        "playerDot": 1
+      },
+      "pass": true,
+      "evidence": "offset=0; both directions derive from locked dashDir, not target offset"
+    },
+    {
+      "id": "O01",
+      "expected": {
+        "overrideNull": true
+      },
+      "actual": {
+        "overrideNull": true
+      },
+      "pass": true,
+      "evidence": "Attack Tank call remains 3-argument"
+    },
+    {
+      "id": "O02",
+      "expected": {
+        "overrideNull": true
+      },
+      "actual": {
+        "overrideNull": true
+      },
+      "pass": true,
+      "evidence": "Attack Charger path not routed through Right override"
+    },
+    {
+      "id": "O03",
+      "expected": {
+        "overrideNull": true
+      },
+      "actual": {
+        "overrideNull": true
+      },
+      "pass": true,
+      "evidence": "Right small special keeps BuildDirectionalLaunchDirection"
+    },
+    {
+      "id": "O04",
+      "expected": {
+        "overrideNull": true
+      },
+      "actual": {
+        "overrideNull": true
+      },
+      "pass": true,
+      "evidence": "Witch keeps BuildDirectionalLaunchDirection"
+    },
+    {
+      "id": "F01",
+      "expected": {
+        "commitOriginalOnce": true,
+        "residualBeforeFinal": true,
+        "noReentry": true
+      },
+      "actual": {
+        "commitOriginalOnce": true,
+        "residualBeforeFinal": true,
+        "noReentry": true
+      },
+      "pass": true,
+      "evidence": "Wrapper -> heavy -> Commit -> original Finish -> final recoil"
+    },
+    {
+      "id": "F02",
+      "expected": {
+        "originalExactlyOnce": true
+      },
+      "actual": {
+        "originalExactlyOnce": true
+      },
+      "pass": true,
+      "evidence": "Two mutually exclusive wrapper branches each call original once"
+    },
+    {
+      "id": "F03",
+      "expected": {
+        "terminalSideEffects": 0
+      },
+      "actual": {
+        "terminalSideEffects": 0
+      },
+      "pass": true,
+      "evidence": "Resolved nonce skips terminal scan"
+    },
+    {
+      "id": "C01",
+      "expected": {
+        "pass": true
+      },
+      "actual": {
+        "pass": true
+      },
+      "pass": true,
+      "evidence": "Short movement does not suppress terminal scan"
+    },
+    {
+      "id": "C02",
+      "expected": {
+        "pass": false
+      },
+      "actual": {
+        "pass": false
+      },
+      "pass": true,
+      "evidence": "Rear heavy rejected"
+    },
+    {
+      "id": "W01",
+      "expected": {
+        "pass": false
+      },
+      "actual": {
+        "pass": false
+      },
+      "pass": true,
+      "evidence": "Strict world LOS blocks"
+    },
+    {
+      "id": "M01",
+      "expected": {
+        "primaryIndex": 7,
+        "transactions": 1,
+        "recoil": 1
+      },
+      "actual": {
+        "primaryIndex": 7,
+        "transactions": 1,
+        "recoil": 1
+      },
+      "pass": true,
+      "evidence": "gap, projection, entindex deterministic order"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "build_marker": "GR_091_TEST7C11D_R29_TERMINAL_HEAVY_HEMISPHERE_SCAN_A",
+  "source_role": "C11D_R29_TERMINAL_HEAVY_HEMISPHERE_SCAN",
+  "version": "0.9.1-test7C11D-r29-terminal-heavy-hemisphere-scan",
+  "schema": "XNP_GR_R29_SOURCE_IDENTITY_V1",
+  "planned_vpk_name": "xnp_gr_0.9.1_test7c11d_r29_terminal_heavy_hemisphere_scan.vpk",
+  "immutable_parent": "XNP_GR_0.9.1_TEST7C11B_R26_RIGHT_HEAVY_PLAYER_RECOIL_RESTORE_SOURCE",
+  "source_name": "XNP_GR_0.9.1_TEST7C11D_R29_TERMINAL_HEAVY_HEMISPHERE_SCAN_SOURCE"
+}

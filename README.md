@@ -5,9 +5,10 @@ High-speed VScript melee mobility mod for Left 4 Dead 2.
 ## Current public line
 
 - Public version: `0.9.1`
-- Current engineering successor: `0.9.1_C11B_R26`
+- Current engineering successor: `0.9.1 / R29 / C11D`
 - Automated gates: PASS
-- User runtime gate: PARTIAL — two visual Right Dash rebound checks remain pending (Tank / Charger)
+- Horizontal / terminal Heavy runtime feel: USER_POSITIVE
+- Later vertical/full-vector rebound experiments: rolled back; not current
 - Multiplayer: NOT TESTED
 
 ## Main gameplay
@@ -54,21 +55,19 @@ No SourceMod or VSLib is required.
 Historical source is preserved. Do not overwrite old stable source snapshots.
 
 - Legacy root `SOURCE/`: historical v0.8.28 source
-- Current v0.9.1 source: `VERSIONS/v0.9.1_R26/SOURCE/`
+- Current v0.9.1 source: `VERSIONS/v0.9.1_R29/SOURCE/`
 
 ## Validation status
 
-R26 passed:
+R29 passed:
 - static audit;
 - official VPK build/reverse identity checks;
 - install identity check;
 - ordinary `c1m1_hotel` load smoke.
 
-Pending user-visible tests:
-1. airborne Right Dash into Tank → player visibly rebounds;
-2. airborne Right Dash into Charger → player visibly rebounds.
-
-Until those two checks pass, R26 must not be described as fully runtime-verified.
+Horizontal and terminal Heavy interaction feel is user-positive. Later
+vertical/full-vector rebound experiments were rolled back and are not part of
+the current baseline. Multiplayer remains not tested.
 
 ## Links
 
