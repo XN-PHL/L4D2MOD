@@ -1,6 +1,8 @@
-# XNP Four-Skill Melee System v0.9.1 / XNP 四技能近战系统 v0.9.1
+# XNP Ghost Runner — Left 4 Dead 2 (L4D2) Four-Skill Dash & Melee Overhaul / 求生之路2 四技能冲刺近战强化
 
-High-speed VScript melee mobility mod for Left 4 Dead 2.
+A standalone Left 4 Dead 2 VScript movement and melee overhaul featuring 8-way Ground Dash, airborne Attack/Right Dash, Tank & Charger control, fall protection, combo damage, Quickdraw and more. No SourceMod or VSLib required.
+
+独立运行的《求生之路2》VScript 移动与近战强化模组：八向地面冲刺、空中攻击/右键冲刺、Tank/Charger 控制、坠落保护、连击伤害、快速拔枪等，无需 SourceMod 或 VSLib。
 
 ## Current public line
 
