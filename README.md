@@ -1,8 +1,14 @@
-# XNP Ghost Runner — Left 4 Dead 2 (L4D2) Four-Skill Dash & Melee Overhaul / 求生之路2 四技能冲刺近战强化
+# XNP Ghost Runner｜求生之路 2
+
+四技能冲刺与近战强化，支持八向地面冲刺和空中连斩。当前仓内版本为 **0.9.1 / R29**，多人模式尚未测试。
+
+**[下载 R29 VPK](https://raw.githubusercontent.com/XN-PHL/L4D2MOD/f2d4b452ea6701bb2cbe8959bb2d0d80e30ebeaa/VERSIONS/v0.9.1_R29/ARTIFACTS/xnp_gr_0.9.1_test7c11d_r29_terminal_heavy_hemisphere_scan.vpk)**，放入 `Left 4 Dead 2/left4dead2/addons`。使用同一 VScript 入口的 XNP 版本只启用一个，无需 SourceMod 或 VSLib。
+
+习惯用 Steam 管理模组的玩家可查看[创意工坊项目页](https://steamcommunity.com/sharedfiles/filedetails/?id=3780918320)，页面标题标示 v0.8.28。[R26 历史预览版](https://github.com/XN-PHL/L4D2MOD/releases/tag/v0.9.1-r26-preview)另有独立附件。
+
+## Left 4 Dead 2 Four-Skill Dash & Melee Overhaul
 
 A standalone Left 4 Dead 2 VScript movement and melee overhaul featuring 8-way Ground Dash, airborne Attack/Right Dash, Tank & Charger control, fall protection, combo damage, Quickdraw and more. No SourceMod or VSLib required.
-
-独立运行的《求生之路2》VScript 移动与近战强化模组：八向地面冲刺、空中攻击/右键冲刺、Tank/Charger 控制、坠落保护、连击伤害、快速拔枪等，无需 SourceMod 或 VSLib。
 
 ## Current public line
 
